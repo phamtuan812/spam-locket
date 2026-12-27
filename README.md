@@ -1,6 +1,15 @@
 # PVTA spamlocket
 
-> **Miễn trừ trách nhiệm (Disclaimer):** Dự án và tài liệu này được chia sẻ **chỉ mang tính chất giáo dục và nghiên cứu kỹ thuật**. Tác giả **không chịu trách nhiệm** đối với bất kỳ hành vi sử dụng sai mục đích, vi phạm điều khoản dịch vụ, hay thiệt hại nào phát sinh; người dùng hoàn toàn tự chịu trách nhiệm khi sử dụng.
+<p>
+  <a href="https://t.me/pvtashare" target="_blank">
+    <img src="https://img.shields.io/badge/Tham_gia_Group_Telegram-t.me%2Fpvtashare-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Group" />
+  </a>
+</p>
+
+> [!CAUTION]
+> **CHỈ DÀNH CHO MỤC ĐÍCH GIÁO DỤC & NGHIÊN CỨU (EDUCATIONAL ONLY)**
+> - **NGHIÊM CẤM BUÔN BÁN, THƯƠNG MẠI HÓA HOẶC ĐÓNG GÓI THU PHÍ** dưới mọi hình thức. Dự án được chia sẻ công khai, hoàn toàn miễn phí.
+> - **TÁC GIẢ KHÔNG CHỊU BẤT KỲ TRÁCH NHIỆM NÀO** đối với mọi rủi ro, gián đoạn dịch vụ hoặc khóa/hạn chế tài khoản phát sinh trong quá trình sử dụng. Người dùng tự quyết định và tự chịu toàn bộ trách nhiệm khi vận hành trên máy và tài khoản của mình.
 
 Công cụ CLI đa luồng hiệu năng cao hỗ trợ gửi/xoá yêu cầu kết bạn Locket qua **HTTP/2** (`curl_cffi` / `httpx`), tích hợp **Rotating Proxy**, **iPhone Wi-Fi MITM** và **MuMuPlayer ADB**.
 
@@ -57,3 +66,10 @@ python PVTA-SpamLocket.py --target <target> --proxy host:port:user:pass --rotati
 ```bash
 python -m pytest -v
 ```
+
+---
+
+## Cộng đồng & Bản quyền
+
+- **Telegram Group:** [https://t.me/pvtashare](https://t.me/pvtashare)
+- **Chỉ phục vụ mục đích giáo dục và nghiên cứu kỹ thuật.** Không chịu trách nhiệm đối với mọi rủi ro phát sinh từ việc sử dụng.
