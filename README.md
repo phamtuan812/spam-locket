@@ -1,5 +1,7 @@
 # PVTA spamlocket
 
+> **Miễn trừ trách nhiệm (Disclaimer):** Dự án và tài liệu này được chia sẻ **chỉ mang tính chất giáo dục và nghiên cứu kỹ thuật**. Tác giả **không chịu trách nhiệm** đối với bất kỳ hành vi sử dụng sai mục đích, vi phạm điều khoản dịch vụ, hay thiệt hại nào phát sinh; người dùng hoàn toàn tự chịu trách nhiệm khi sử dụng.
+
 Công cụ CLI đa luồng hiệu năng cao hỗ trợ gửi/xoá yêu cầu kết bạn Locket qua **HTTP/2** (`curl_cffi` / `httpx`), tích hợp **Rotating Proxy**, **iPhone Wi-Fi MITM** và **MuMuPlayer ADB**.
 
 ## Cài đặt
