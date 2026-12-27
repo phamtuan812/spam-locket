@@ -36,6 +36,12 @@ python PVTA-SpamLocket.py
     ```
   - **`[00]` Thoát Tool**
 
+## Thiết bị lấy Token (iPhone Jailbreak & thường)
+
+- **Chưa có iPhone Jailbreak:** Dùng bình thường qua **iPhone Wi-Fi Proxy MITM** (`[01]` -> `[1]` hoặc `[2]` `--watch`), cài chứng chỉ tại `http://mitm.it` rồi mở Locket để bắt `X-Firebase-AppCheck`.
+- **Có iPhone Jailbreak càng tốt:** Hỗ trợ `frida-server` trực tiếp trên iOS để vượt SSL pinning chặt, theo dõi/bắt `X-Firebase-AppCheck` trực tiếp ở tầng app mà không phụ thuộc hoàn toàn vào cấu hình Wi-Fi Proxy thủ công hay bản cập nhật pinning mới.
+- **Lưu ý giới hạn:** Mỗi `X-Firebase-AppCheck` JWT có hạn ~1 giờ và bị Locket giới hạn ~5 tài khoản liên tiếp trên cùng token (`HTTP 429`). Nên kết hợp `--watch`, `--token-url` hoặc nhiều thiết bị để xoay token liên tục.
+
 ## Rotating Proxy
 
 Sao chép [proxy.example.txt](proxy.example.txt) thành `proxy.txt` rồi điền danh sách proxy của bạn (tự động nhận diện proxy xoay khi trùng lặp >= 5 dòng hoặc gắn prefix `(rotating)` / `# rotating`), hoặc truyền trực tiếp qua CLI:
