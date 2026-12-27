@@ -1,0 +1,9 @@
+requests
+urllib3
+PySocks
+curl_cffi
+httpx[http2]
+cryptography
+mitmproxy
+frida
+pytest

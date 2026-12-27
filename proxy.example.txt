@@ -1,0 +1,19 @@
+# Copy file này thành proxy.txt rồi điền danh sách proxy thật của bạn (proxy.txt được .gitignore bỏ qua).
+# Hỗ trợ các định dạng sau:
+#
+# 1. HTTP/HTTPS không auth:
+# host:port
+#
+# 2. HTTP/HTTPS có auth (user:pass):
+# host:port:user:pass
+# http://user:pass@host:port
+#
+# 3. Rotating Proxy Gateway (hoặc lặp cùng 1 dòng >= 5 lần / gắn # rotating):
+# (rotating)host:port:user:pass
+# (rotating+socks5)host:port:user:pass
+# host:port:user:pass # rotating
+#
+# 4. SOCKS4 / SOCKS5:
+# (Socks5)host:port
+# (Socks5)host:port:user:pass
+# socks5://user:pass@host:port

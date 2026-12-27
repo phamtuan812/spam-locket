@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ag_buf.txt
+token.json
+captured_api.json
+captured_api_*.json
+proxy.txt
+pvta_spamlocket_config.json
+*.log
+.env
